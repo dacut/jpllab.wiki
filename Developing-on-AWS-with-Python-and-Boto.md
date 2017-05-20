@@ -1,7 +1,7 @@
 # Developing on AWS with Python and Boto
 
 ## Agenda: Day 1
-* [[Logistics: Bootstrapping your development environment|D1L01_Logistics_Bootstrapping_your_development_environment]] (30 minutes)
+* [[Logistics: Bootstrapping your development environment]] (30 minutes)
 * [[Quick tour of Python|D1L02_Quick_Tour_of_Python]] (30 minutes)
 * [[Managing your development environment with virtualenv and pip|D1L03_Managing_your_development_environment_with_virtualenv_and_pip]] (15 minutes)
 * Break (15 minutes)
