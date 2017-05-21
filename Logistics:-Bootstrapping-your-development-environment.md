@@ -26,7 +26,7 @@ You may use your Mac or Linux laptop, or the lab cluster. **Windows is not suppo
 
 ### Accessing the lab cluster from a Windows laptop
 1. Install PuTTY if you don't already have it. Choose either the [64-bit installer](https://the.earth.li/~sgtatham/putty/latest/w64/putty-64bit-0.69-installer.msi) or [32-bit installer](https://the.earth.li/~sgtatham/putty/latest/w32/putty-0.69-installer.msi).
-2. Download the PuTTY PPK file using the directions from "SSH credentials" below.
+2. Download the PuTTY PPK file using the directions from https://keys.jpllab.net/
 3. In the PuTTY configuration window (see below for details):
     * Set the autologin username (Connection > Data, Auto-login username) to your lab username
     * Add the PPK file to PuTTY (Connection > SSH > Auth, Private key file for authentication)
