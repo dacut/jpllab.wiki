@@ -4,11 +4,11 @@ You may use your Mac or Linux laptop, or access the lab cluster from Mac, Linux,
 ### Setting up a Mac laptop
 1. Install Homebrew, if you have not already done so: https://brew.sh/
 2. Install Python 3: `brew install python3`
-3. Install virtualenv: `pip3 install virtualenv`
-4. Install the AWS CLI: `pip3 install awscli`
-5. Optional: Install Jupyter Notebooks: `pip3 install jupyter`
-6. Get the AWS access and secret key from https://keys.jpllab.net/
-7. Configure the AWS CLI with `aws configure`. Use `us-west-2` as the default region.
+3. Install GDAL: `brew install GDAL --with-armadillo --with-complete --with-libkml --with-unsupported`
+3. Install virtualenv, and the AWS CLI: `pip3 install virtualenv awscli`
+4. Optional: Install Jupyter Notebooks: `pip3 install jupyter`
+5. Get the AWS access and secret key from https://keys.jpllab.net/
+6. Configure the AWS CLI with `aws configure`. Use `us-west-2` as the default region.
 
 ### Setting up an Ubuntu 16.04 LTS laptop
 1. Update your APT repository information: `sudo apt-get update`
@@ -18,6 +18,11 @@ You may use your Mac or Linux laptop, or access the lab cluster from Mac, Linux,
 5. Download the AWS access and secret key using the directions from "AWS credentials" below.
 6. Get the AWS access and secret key from https://keys.jpllab.net/
 7. Configure the AWS CLI with `aws configure`. Use `us-west-2` as the default region.
+
+### Setting up your account on the lab cluster.
+1. Follow the directions below for accessing the cluster; there are separate directions for MacOS/Linux and Windows.
+2. Get the AWS access and secret key from https://keys.jpllab.net/
+3. Configure the AWS CLI with `aws configure`. Use `us-west-2` as the default region.
 
 ### Accessing the lab cluster from a Mac or Linux laptop
 1. Download the PEM file from https://keys.jpllab.net/
@@ -36,8 +41,5 @@ You may use your Mac or Linux laptop, or access the lab cluster from Mac, Linux,
 ![PuTTY Autologin Username](http://jpllab.net/putty-autologin-username.png) ![PuTTY PPK Key](http://jpllab.net/putty-private-key.png) ![PuTTY Save Session](http://jpllab.net/putty-session-save.png)
 
 
-## Editing files
-Use the text editor of your choice to edit code. The lab servers have emacs, nano, and vi configured.
 
-If you prefer, you may use a Jupyter Notebook. To launch it from your laptop, type: `jupyter-notebook`.  
-To launch it from a lab machine, type: `lab-jupyter-notebook`. Make a note of the first line of output! You will need to change the `0.0.0.0` IP address to this one.
+
