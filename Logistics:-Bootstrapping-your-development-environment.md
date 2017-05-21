@@ -1,5 +1,5 @@
 ## What machines to use
-You may use your Mac or Linux laptop, or the lab cluster. **Windows is not supported for parts of this lab.**
+You may use your Mac or Linux laptop, or access the lab cluster from Mac, Linux, or Windows. **Parts of this lab will not run on Windows.**
 
 ### Setting up a Mac laptop
 1. Install Homebrew, if you have not already done so: https://brew.sh/
