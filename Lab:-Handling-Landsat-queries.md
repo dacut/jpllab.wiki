@@ -38,3 +38,15 @@ This includes a scene description, which has been imported into S3 as `s3://jpll
 An open source city to latitude/longitude mapping, the [Free World Cities Database](https://www.maxmind.com/en/free-world-cities-database), is available as the `world_cities` table.
 
 If you wish to manipulate and render images, we recommend installing the [Pillow](https://python-pillow.org/) library into your virtual environment. `pip install pillow` should suffice.
+
+You will need to create your own SQS queue. We recommend doing this through the console, but you can do it programmatically if you prefer.
+
+# Deliverables
+The primary deliverable will be an application that runs in a loop, constantly polling your SQS queue for messages. When a message is retrieved, your application should:
+
+* Start processing the request.
+* If the processing requires more time than the message visibility timeout, periodically reset the message visibility timeout.
+* Write the results to the `ResultObject` location.
+* Delete the SQS message.
+
+In addition, you should write a small tool to submit requests so you can test your application.
