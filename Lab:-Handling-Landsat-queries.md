@@ -29,3 +29,12 @@ The outputs will be in JSON format:
         "LongitudeScan": nn.n, (REQUIRED: longitude to scan around city)
         "Images": ["s3://landsat-pds/...", ...] (REQUIRED: URLs of the images found).
     }
+
+# Resources
+We'll be working with the [Landsat public dataset](https://aws.amazon.com/public-datasets/landsat/).
+
+This includes a scene description, which has been imported into S3 as `s3://jpllab.net/landsat-scenes/scene-list.gz`. This is available in Athena as the `scene_list` table.
+
+An open source city to latitude/longitude mapping, the [Free World Cities Database](https://www.maxmind.com/en/free-world-cities-database), is available as the `world_cities` table.
+
+If you wish to manipulate and render images, we recommend installing the [Pillow](https://python-pillow.org/) library into your virtual environment. `pip install pillow` should suffice.
