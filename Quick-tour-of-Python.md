@@ -1,7 +1,7 @@
 # The definitive tutorial
-(The Python Tutorial)[https://docs.python.org/3/tutorial/] is a well written guide to learning Python. For those who are unfamiliar with the language, we recommend taking the time to go through it.
+[The Python Tutorial](https://docs.python.org/3/tutorial/) is a well written guide to learning Python. For those who are unfamiliar with the language, we recommend taking the time to go through it.
 
-Keeping a browser tab open to (The Python Standard Library guide)[https://docs.python.org/3/library/] is also recommended.
+Keeping a browser tab open to [The Python Standard Library guide](https://docs.python.org/3/library/) is also recommended.
 
 This is a quick 30-minute overview to get us through the lab.
 
@@ -63,7 +63,7 @@ The usual mathematical operators are available, but the behavior might be surpri
     * `/`: Arithmetic division. In Python 3 or Python 2 with `from __future__ import division`, integral division is a float.
         * Python 2 without `from __future__ import division`: `3 / 2 == 1`
         * Python 3, Python 2 with `from __future__ import division`: `3 / 2 == 1.5`
-    * `//`: Integral division, rounded toward -∞ (not zero, like how C does it) ((why))[http://python-history.blogspot.com/2010/08/why-pythons-integer-division-floors.html]:
+    * `//`: Integral division, rounded toward -∞ (not zero, like how C does it) [(why?)](http://python-history.blogspot.com/2010/08/why-pythons-integer-division-floors.html):
         * `3 // 2 == 1`
         * `-3 // 2 == -2`
     * `%`: Remainder or string substitution (though many prefer the `.format()` method on strings now).
@@ -87,7 +87,7 @@ As in C, assignment may be combined with these operators:
 However, there are no increment or decrement (`++`, `--`) operators. Use `+= 1` and `-= 1` instead.
 
 # Indentation
-Blocks are denoted via indentation. Convention is to use four spaces. Per (PEP-8, the official Python style guide)[https://www.python.org/dev/peps/pep-0008/], only barbarians use tabs.
+Blocks are denoted via indentation. Convention is to use four spaces. Per [PEP-8, the official Python style guide](https://www.python.org/dev/peps/pep-0008/), only barbarians use tabs.
 
     for pole in circuit.poles:
         if pole.real > 0:
@@ -276,7 +276,7 @@ Here's an example of a Python class.
 
 By convention, properties and methods starting with a single underscore (e.g. `_internal_state`) are not intended for public use. Properties and methods starting with double underscores (e.g. `__secret_info`) have their name mangled to make them semi-private; these are rarely used.
 
-Members with double underscores before and after the name are special. In addition to `__init__`, `__del__`, `__str__`, and `__repr__`, there are numeric methods like `__add__` (overloads the `+` operator), `__setitem__` (overloads e.g. `x[0] = None`), etc. (The Python Language Reference)[https://docs.python.org/3/reference/datamodel.html#basic-customization] has details on the special names available.
+Members with double underscores before and after the name are special. In addition to `__init__`, `__del__`, `__str__`, and `__repr__`, there are numeric methods like `__add__` (overloads the `+` operator), `__setitem__` (overloads e.g. `x[0] = None`), etc. [The Python Language Reference](https://docs.python.org/3/reference/datamodel.html#basic-customization) has details on the special names available.
 
 # Modules and packages
 As seen earlier, external functionality in libraries can be imported. There are two forms of the import statement:
