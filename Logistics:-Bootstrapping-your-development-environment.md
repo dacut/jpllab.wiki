@@ -9,7 +9,7 @@ You may use your Mac or Linux laptop, or access the lab cluster from Mac, Linux,
 2. Install Python 3: `brew install python3`
 3. Install virtualenv, and the AWS CLI: `pip3 install virtualenv awscli`
 4. Optional: Install Jupyter Notebooks: `pip3 install jupyter`
-5. Get the AWS access and secret key from https://keys.jpllab.net/
+5. Get the AWS access and secret key from http://keys.jpllab.net/
 6. Configure the AWS CLI with `aws configure`. Use `us-west-2` as the default region.
 
 ## Setting up an Ubuntu 16.04 LTS laptop
@@ -18,12 +18,12 @@ You may use your Mac or Linux laptop, or access the lab cluster from Mac, Linux,
 3. Install the AWS CLI: `pip3 install awscli`
 4. Optional: Install Jupyter Notebooks: `sudo pip3 install jupyter`
 5. Download the AWS access and secret key using the directions from "AWS credentials" below.
-6. Get the AWS access and secret key from https://keys.jpllab.net/
+6. Get the AWS access and secret key from http://keys.jpllab.net/
 7. Configure the AWS CLI with `aws configure`. Use `us-west-2` as the default region.
 
 ## Setting up your account on the lab cluster.
 1. Follow the directions below for accessing the cluster; there are separate directions for MacOS/Linux and Windows.
-2. Get the AWS access and secret key from https://keys.jpllab.net/
+2. Get the AWS access and secret key from http://keys.jpllab.net/
 3. Configure the AWS CLI with `aws configure`. Use `us-west-2` as the default region.
 
 ## Accessing the lab cluster from a Mac or Linux laptop
@@ -34,7 +34,7 @@ You may use your Mac or Linux laptop, or access the lab cluster from Mac, Linux,
 
 ## Accessing the lab cluster from a Windows laptop
 1. Install PuTTY if you don't already have it. Choose either the [64-bit installer](https://the.earth.li/~sgtatham/putty/latest/w64/putty-64bit-0.69-installer.msi) or [32-bit installer](https://the.earth.li/~sgtatham/putty/latest/w32/putty-0.69-installer.msi).
-2. Download the PuTTY PPK file using the directions from https://keys.jpllab.net/
+2. Download the PuTTY PPK file using the directions from http://keys.jpllab.net/
 3. In the PuTTY configuration window (see below for details):
     * Set the autologin username (Connection > Data, Auto-login username) to your lab username
     * Add the PPK file to PuTTY (Connection > SSH > Auth, Private key file for authentication)
