@@ -1,3 +1,10 @@
+# The definitive tutorial
+(The Python Tutorial)[https://docs.python.org/3/tutorial/] is a well written guide to learning Python. For those who are unfamiliar with the language, we recommend taking the time to go through it.
+
+Keeping a browser tab open to (The Python Standard Library guide)[https://docs.python.org/3/library/] is also recommended.
+
+This is a quick 30-minute overview to get us through the lab.
+
 # Types
 Python is a strong, dynamically typed language.
 
@@ -172,6 +179,9 @@ All other values are considered `True`.
 Functions are defined using the `def` keyword.
 
     def fibonacci(n):
+        """
+        Compute the nth Fibonacci number.
+        """
         if n <= 1:
             return 1
         return fibonacci(n - 1) + fibonacci(n - 2)
@@ -216,3 +226,65 @@ Functions can accept variable numbers of arguments:
     >>> varargs(1, 2, 3, x=4, y=5)
     Positional arguments: (1, 2, 3)
     Keyword arguments: {'x': 4, 'y': 5}
+
+# Classes
+The elevator summary: Python supports multiple inheritance. The `self` parameter is explicit. The root of the object hierarchy is `object`. Constructors are named `__init__`, destructors are rarely needed but are called `__del__`. Converting an object to string is via the `__str__` method; printing it on the REPL is `__repr__`.
+
+Here's an example of a Python class.
+
+    class Parser(BaseParser): # Inherits from BaseParser
+        """
+        Imaginary parser to show off Python classes.
+        """
+        parser_name = "Lab Parser" # class-wide member
+        
+        def __init__(self, fd):
+            super(BaseParser, self).__init__() # Call the superclass constructor
+            self.fd = fd
+        
+        @property
+        def filename(self): # This makes filename accessible as a property.
+            return self.fd.filename # Get it from the file object.
+        
+        def read(self, *args, **kw):
+            """
+            Return the next amount of data from the underlying file.
+            """
+            return self.fd.read(*args, **kw)
+        
+        def __repr__(self):
+            """
+            Customize the representation of this on the REPL.
+            """
+            return "Parser, reading %s" % self.filename
+        
+        @classmethod
+        def open_filename(cls, filename):
+            """
+            This is a class method; similar to a static method, but the class
+            used to call it is passed as the first parameter.
+            """
+            return cls(open(filename, "r"))
+        
+        @staticmethod
+        def remove_newlines(s):
+            """
+            This is a static method. Basically, it's a function that is scoped
+            to the namespace of the class.
+            """
+            return s.replace("\n", "")
+
+By convention, properties and methods starting with a single underscore (e.g. `_internal_state`) are not intended for public use. Properties and methods starting with double underscores (e.g. `__secret_info`) have their name mangled to make them semi-private; these are rarely used.
+
+Members with double underscores before and after the name are special. In addition to `__init__`, `__del__`, `__str__`, and `__repr__`, there are numeric methods like `__add__` (overloads the `+` operator), `__setitem__` (overloads e.g. `x[0] = None`), etc. (The Python Language Reference)[https://docs.python.org/3/reference/datamodel.html#basic-customization] has details on the special names available.
+
+# Modules and packages
+As seen earlier, external functionality in libraries can be imported. There are two forms of the import statement:
+
+    import os               # Everything in the os module is available as os.name
+    from os import environ  # Bring just environ in, unadorned.
+
+Packages combine modules into a directory structure. To make a directory appear to be a package:
+
+* The directory must be listed in `sys.path`. This is initialized from the `$PYTHONPATH` environment variable.
+* The directory must have a file named `__init__.py`. This can be empty, or it can define top-level functions, classes, and variables.
