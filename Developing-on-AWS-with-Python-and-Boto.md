@@ -3,8 +3,8 @@
 * [[Quick tour of Python]] (30 minutes)
 * [[Managing your development environment with virtualenv and pip]] (15 minutes)
 * Break (15 minutes)
-* [[Using Boto]] (45 minutes)
-* Lab: TBD (45-60 minutes)
+* [Using Boto](http://boto3.readthedocs.io/en/latest/index.html) (45 minutes)
+* [[Lab: Handling Landsat queries]] (45-60 minutes)
 
 ## Agenda: Day 2
 * [[Developing a web service: Introduction to Flask]] (30 minutes)
