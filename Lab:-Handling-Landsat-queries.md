@@ -25,8 +25,8 @@ The outputs will be in JSON format:
         "City": "<name of city>", (REQUIRED if successful)
         "Province": "<name of province>", (REQUIRED if successful)
         "CountryCode": "<ISO country code>", (REQUIRED if successful)
-        "LatitudeScan": nn.n, (REQUIRED if successful: latitude scanned around city)
-        "LongitudeScan": nn.n, (REQUIRED if successful: longitude to scan around city)
+        "Latitude": nn.n, (REQUIRED if successful: latitude of the city)
+        "Longitude": nn.n, (REQUIRED if successful: longitude of the city)
         "Images": ["s3://landsat-pds/...", ...] (REQUIRED if successful: URLs of the images found).
     }
 
