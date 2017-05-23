@@ -20,14 +20,14 @@ The inputs will be in JSON format:
 The outputs will be in JSON format:
 
     {
-        "City": "<name of city>", (REQUIRED)
         "Status": "SUCCESS|ERROR", (REQUIRED)
         "ErrorMessage": "<why the request failed>", (REQUIRED if error)
+        "City": "<name of city>", (REQUIRED if successful)
         "Province": "<name of province>", (REQUIRED if successful)
         "CountryCode": "<ISO country code>", (REQUIRED if successful)
-        "LatitudeScan": nn.n, (REQUIRED: latitude scanned around city)
-        "LongitudeScan": nn.n, (REQUIRED: longitude to scan around city)
-        "Images": ["s3://landsat-pds/...", ...] (REQUIRED: URLs of the images found).
+        "LatitudeScan": nn.n, (REQUIRED if successful: latitude scanned around city)
+        "LongitudeScan": nn.n, (REQUIRED if successful: longitude to scan around city)
+        "Images": ["s3://landsat-pds/...", ...] (REQUIRED if successful: URLs of the images found).
     }
 
 # Resources
