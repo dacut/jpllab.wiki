@@ -7,10 +7,9 @@
 * [[Lab: Handling Landsat queries]] (45-60 minutes)
 
 ## Agenda: Day 2
+* Lab: Handling Landsat queries -- Solutions and Discussion (60 minutes)
 * [[Developing a web service: Introduction to Flask]] (30 minutes)
-* [[Flask lab]] (30 minutes)
 * Break (15 minutes)
-* [[Introduction to Lambda and API Gateway]] (30 minutes)
-* [[Lambda lab]] (30 minutes)
-* [[Flask + Lambda: Zappa]] (30 minutes)
-* [[Conclusion and informal Q&A]]
+* Introduction to Lambda and API Gateway (30 minutes)
+* Flask + Lambda: Zappa (30 minutes)
+* Conclusion and informal Q&A
